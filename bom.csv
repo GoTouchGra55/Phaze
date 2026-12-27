@@ -1,5 +1,6 @@
-#,Component / Item,Specifications,Qty.,Price (USD),Supplier,Link
-1,SMD Resistor Assortment,"660 pcs, mixed packages and values",1,0.0,Daraz,https://www.daraz.com.np/products/000000pcs-040222-10hm-910k-ohm-5-80llasex-cp0pcs-u003d-4000pcs-i416649373-s1793309546.html
-2,SMD Ceramic Capacitor Assortment,"2,500 pcs, 50 values, mixed packages (0402/0603/0805)",1,0.0,Daraz,https://www.daraz.com.np/products/2500pcs-50-values-capacitor-smd-0402-0603-0805-smd-ceramic-capacitors-assortment-kit-1p-10uf-1pf-5pf-10pf-100pf-1nf-102-333-474-i1514281975-s12310158935.html
-3,JLCPCB PCB Fabrication & Assembly,PCB manufacturing and assembly order,1 order,241.02,JLCPCB,https://jlcpcb.com
-,GRAND TOTAL,,,241.02,,
+Category,Item,Quantity,Supplier,Unit Cost (USD),Total Cost (USD),Link
+PCB manufacturing,JLCPCB order,1,JLCPCB,241.02,241.02,https://jlcpcb.com/
+Shipping,FedEx shipping,1,FedEx,36.62,36.62,Included in the quoted JLCPCB total
+Passive components,SMD resistors,As required,Daraz,0.00,8.77,https://tinyurl.com/mw74cxa4
+Passive components,SMD capacitors,As required,Daraz,0.00,9.01,https://tinyurl.com/2kce6a92
+TOTAL,,,,,295.42,
