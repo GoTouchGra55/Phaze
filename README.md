@@ -29,10 +29,9 @@ SEE [SCHEMATICS](KiCAD/Phaze.pdf)
 | Category           | Item             |    Quantity | Supplier     | Unit Cost (USD) | Total Cost (USD) | Link                                |
 | ------------------ | ---------------- | ----------: | ------------ | --------------: | ---------------: | ----------------------------------- |
 | PCB manufacturing  | JLCPCB order     |           1 | JLCPCB       |         $241.02 |          $241.02 | [JLCPCB](https://jlcpcb.com/)       |
-| Shipping           | FedEx shipping   |           1 | FedEx        |          $36.62 |           $36.62 | Included in the quoted JLCPCB total |
 | Passive components | SMD resistors    | As required | Daraz        |           $0.00 |            $8.77 | [DARAZ](https://tinyurl.com/mw74cxa4)|
 | Passive components | SMD capacitors   | As required | Daraz        |           $0.00 |            $9.01 | [DARAZ](https://tinyurl.com/2kce6a92)|
-| **TOTAL**          |                  |             |              |                 |      **$295.42** |                                     |
+| **TOTAL**          |                  |             |              |                 |      **$258.8** |                                     |
 
 ## License
 ### MIT License - See [LICENSE](LICENSE)
